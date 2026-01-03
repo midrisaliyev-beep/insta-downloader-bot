@@ -1,0 +1,4 @@
+aiogram
+instaloader
+yt-dlp
+aiohttp
